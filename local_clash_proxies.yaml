@@ -31,45 +31,52 @@ dns:
   - +.googleapis.cn
   - +.gvt1.com
 proxies:
-- {"name":"Relay_-🇺🇸US_01","server":"104.16.0.1","type":"vmess","port":8443,"udp":true,"uuid":"60441548-b68e-43b2-8191-e3b884be4b3c","alterId":0,"cipher":"auto","network":"ws","servername":"v2ray1.dozapp.xyz","http-opts":{},"h2-opts":{},"tls":true,"ws-opts":{"path":"/lMnsZUN4/","headers":{"Host":"v2ray1.dozapp.xyz"}}}
-- {"name":"Pool_🇩🇰DK_02","server":"158.173.6.208","type":"vmess","country":"🇩🇰DK","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
-- {"name":"Relay_🇮🇷IR-🇩🇪DE_03","server":"151.242.31.198","type":"ss","country":"🇮🇷IR","port":19999,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","cipher":"aes-256-gcm"}
-- {"name":"Relay_🇮🇷IR-🇩🇪DE_04","server":"151.242.31.18","type":"ss","country":"🇮🇷IR","port":19999,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","cipher":"aes-256-gcm"}
-- {"name":"Relay_🇮🇷IR-🇳🇱NL_05","server":"151.247.88.89","type":"vmess","country":"🇮🇷IR","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
-- {"name":"Relay_🇮🇷IR-🇩🇪DE_06","server":"151.242.31.188","type":"vmess","country":"🇮🇷IR","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
-- {"name":"Relay_🇳🇿NZ-🇪🇸ES_07","server":"202.50.253.141","type":"vmess","country":"🇳🇿NZ","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
-- {"name":"Relay_🇺🇸US-🇺🇸US_08","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":46736,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"tls1.2_ticket_auth","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_09","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7015,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_10","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":49997,"password":"di15PV","cipher":"rc4-md5","protocol":"auth_aes128_md5","obfs":"tls1.2_ticket_auth","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_11","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":26774,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
+- {"name":"_01","server":"202.50.253.18","type":"ss","port":19999,"udp":true,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","cipher":"aes-256-gcm"}
+- {"name":"_02","server":"8.211.174.191","type":"ss","port":5555,"udp":true,"password":"123456","cipher":"aes-256-gcm"}
+- {"name":"_03","server":"47.91.18.202","type":"ss","port":5555,"udp":true,"password":"123456","cipher":"aes-256-gcm"}
+- {"name":"_04","server":"82.47.148.35","type":"vmess","port":1270,"udp":true,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","servername":"xmfhlpy.com","http-opts":{},"h2-opts":{},"tls":true}
+- {"name":"Pool_🇮🇷IR_05","server":"151.244.213.27","type":"ss","country":"🇮🇷IR","port":19999,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","cipher":"aes-256-gcm"}
+- {"name":"Pool_🇮🇷IR_06","server":"151.244.213.9","type":"ss","country":"🇮🇷IR","port":19999,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","cipher":"aes-256-gcm"}
+- {"name":"Pool_🇮🇷IR_07","server":"151.244.213.42","type":"vmess","country":"🇮🇷IR","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
+- {"name":"Pool_🇮🇷IR_08","server":"151.244.213.51","type":"vmess","country":"🇮🇷IR","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
+- {"name":"Pool_🇮🇷IR_09","server":"151.244.213.24","type":"vmess","country":"🇮🇷IR","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
+- {"name":"Relay_🇯🇵JP-🇪🇸ES_10","server":"sclass-c2.catcat321.com","type":"trojan","country":"🇯🇵JP","port":20003,"password":"ca71cf46-cebd-42f1-8c1f-42f60dac6246","sni":"hk.catxstar.com","skip-cert-verify":true,"udp":true}
+- {"name":"Relay_🇳🇿NZ-🇪🇸ES_11","server":"202.50.253.69","type":"vmess","country":"🇳🇿NZ","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
 - {"name":"Relay_🇺🇸US-🇺🇸US_12","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":18566,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_13","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7003,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_14","server":"nm3.boom.party","type":"ssr","country":"🇺🇸US","port":13000,"password":"Uk92CS","cipher":"aes-256-cfb","protocol":"auth_aes128_sha1","obfs":"http_simple"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_13","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":58427,"password":"di15PV","cipher":"rc4-md5","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_14","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7001,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
 - {"name":"Relay_🇺🇸US-🇺🇸US_15","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7018,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_16","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":58427,"password":"di15PV","cipher":"rc4-md5","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_17","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7012,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_18","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7016,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_19","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7001,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
-- {"name":"Pool_🇺🇸US_20","server":"64.204.147.197","type":"vmess","country":"🇺🇸US","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
-- {"name":"Relay_🇺🇸US-🇺🇸US_21","server":"173.232.182.114","type":"vmess","country":"🇺🇸US","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
-- {"name":"Relay_🇺🇸US-🇺🇸US_22","server":"76.9.109.15","type":"vmess","country":"🇺🇸US","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
+- {"name":"Relay_🇺🇸US-🇺🇸US_16","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7012,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_17","server":"nm3.boom.party","type":"ssr","country":"🇺🇸US","port":13000,"password":"Uk92CS","cipher":"aes-256-cfb","protocol":"auth_aes128_sha1","obfs":"http_simple"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_18","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":26774,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_19","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":46736,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"tls1.2_ticket_auth","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_20","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7003,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_21","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7016,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_22","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":49997,"password":"di15PV","cipher":"rc4-md5","protocol":"auth_aes128_md5","obfs":"tls1.2_ticket_auth","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_23","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7015,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
+- {"name":"Pool_🇺🇸US_24","server":"64.204.147.53","type":"vmess","country":"🇺🇸US","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
+- {"name":"Relay_🇺🇸US-🇺🇸US_25","server":"68.67.199.44","type":"vmess","country":"🇺🇸US","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
+- {"name":"Pool_🇺🇸US_26","server":"188.208.48.8","type":"vmess","country":"🇺🇸US","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
+- {"name":"Pool_🇺🇸US_27","server":"64.204.147.161","type":"vmess","country":"🇺🇸US","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
+- {"name":"Pool_🇺🇸US_28","server":"64.204.147.89","type":"vmess","country":"🇺🇸US","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
+- {"name":"Pool_🇺🇸US_29","server":"64.204.147.69","type":"vmess","country":"🇺🇸US","port":11371,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
 proxy-groups:
 - name: loadbalance1
   type: fallback
   stragery: consistent-hashing
   tolerance: 300
   proxies:
-  - Relay_-🇺🇸US_01
-  - Pool_🇩🇰DK_02
-  - Relay_🇮🇷IR-🇩🇪DE_03
-  - Relay_🇮🇷IR-🇩🇪DE_04
-  - Relay_🇮🇷IR-🇳🇱NL_05
-  - Relay_🇮🇷IR-🇩🇪DE_06
-  - Relay_🇳🇿NZ-🇪🇸ES_07
-  - Relay_🇺🇸US-🇺🇸US_08
-  - Relay_🇺🇸US-🇺🇸US_09
-  - Relay_🇺🇸US-🇺🇸US_10
-  - Relay_🇺🇸US-🇺🇸US_11
+  - _01
+  - _02
+  - _03
+  - _04
+  - Pool_🇮🇷IR_05
+  - Pool_🇮🇷IR_06
+  - Pool_🇮🇷IR_07
+  - Pool_🇮🇷IR_08
+  - Pool_🇮🇷IR_09
+  - Relay_🇯🇵JP-🇪🇸ES_10
+  - Relay_🇳🇿NZ-🇪🇸ES_11
   - Relay_🇺🇸US-🇺🇸US_12
   - Relay_🇺🇸US-🇺🇸US_13
   - Relay_🇺🇸US-🇺🇸US_14
@@ -78,9 +85,16 @@ proxy-groups:
   - Relay_🇺🇸US-🇺🇸US_17
   - Relay_🇺🇸US-🇺🇸US_18
   - Relay_🇺🇸US-🇺🇸US_19
-  - Pool_🇺🇸US_20
+  - Relay_🇺🇸US-🇺🇸US_20
   - Relay_🇺🇸US-🇺🇸US_21
   - Relay_🇺🇸US-🇺🇸US_22
+  - Relay_🇺🇸US-🇺🇸US_23
+  - Pool_🇺🇸US_24
+  - Relay_🇺🇸US-🇺🇸US_25
+  - Pool_🇺🇸US_26
+  - Pool_🇺🇸US_27
+  - Pool_🇺🇸US_28
+  - Pool_🇺🇸US_29
   url: https://clients3.google.com/generate_204
   interval: 600
 rules:
