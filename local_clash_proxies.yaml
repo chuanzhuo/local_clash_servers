@@ -31,24 +31,27 @@ dns:
   - +.googleapis.cn
   - +.gvt1.com
 proxies:
-- {"name":"_01","server":"149.7.16.241","type":"ss","port":19999,"udp":true,"password":"ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=","cipher":"aes-256-gcm"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_01","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7016,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
 - {"name":"Relay_🇺🇸US-🇺🇸US_02","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7012,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_03","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":26774,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_04","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7003,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_05","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7018,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_06","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":49997,"password":"di15PV","cipher":"rc4-md5","protocol":"auth_aes128_md5","obfs":"tls1.2_ticket_auth","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_07","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7001,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_08","server":"nm3.boom.party","type":"ssr","country":"🇺🇸US","port":13000,"password":"Uk92CS","cipher":"aes-256-cfb","protocol":"auth_aes128_sha1","obfs":"http_simple"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_09","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":46736,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"tls1.2_ticket_auth","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_10","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":18566,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
-- {"name":"Relay_🇺🇸US-🇺🇸US_11","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7015,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_03","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":58427,"password":"di15PV","cipher":"rc4-md5","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_04","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":26774,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_05","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":46736,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"tls1.2_ticket_auth","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_06","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7001,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_07","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7015,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_08","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7018,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_09","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":49997,"password":"di15PV","cipher":"rc4-md5","protocol":"auth_aes128_md5","obfs":"tls1.2_ticket_auth","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_10","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":7003,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_11","server":"api.meituan88.com","type":"ssr","country":"🇺🇸US","port":18566,"password":"di15PV","cipher":"chacha20-ietf","protocol":"auth_aes128_md5","obfs":"plain","obfs-param":"33f313723.douyin.com"}
+- {"name":"Relay_🇺🇸US-🇺🇸US_12","server":"nm3.boom.party","type":"ssr","country":"🇺🇸US","port":13000,"password":"Uk92CS","cipher":"aes-256-cfb","protocol":"auth_aes128_sha1","obfs":"http_simple"}
+- {"name":"Pool_🇺🇸US_13","server":"64.204.147.62","type":"vmess","country":"🇺🇸US","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
+- {"name":"Relay_🏁ZZ-🇩🇪DE_14","server":"185.164.175.44","type":"vmess","country":"🏁ZZ","port":1270,"uuid":"5c040f1d-45db-43bd-8d46-e4950e433735","alterId":0,"cipher":"auto","network":"tcp","http-opts":{},"h2-opts":{},"tls":true,"skip-cert-verify":true}
 proxy-groups:
 - name: loadbalance1
   type: fallback
   stragery: consistent-hashing
   tolerance: 300
   proxies:
-  - _01
+  - Relay_🇺🇸US-🇺🇸US_01
   - Relay_🇺🇸US-🇺🇸US_02
   - Relay_🇺🇸US-🇺🇸US_03
   - Relay_🇺🇸US-🇺🇸US_04
@@ -59,6 +62,9 @@ proxy-groups:
   - Relay_🇺🇸US-🇺🇸US_09
   - Relay_🇺🇸US-🇺🇸US_10
   - Relay_🇺🇸US-🇺🇸US_11
+  - Relay_🇺🇸US-🇺🇸US_12
+  - Pool_🇺🇸US_13
+  - Relay_🏁ZZ-🇩🇪DE_14
   url: https://clients3.google.com/generate_204
   interval: 600
 rules:
